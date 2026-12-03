@@ -38,7 +38,7 @@ export async function pourTransition(fromEl, bottleHtml, onMid, { milky = false 
   const vw = innerWidth, vh = innerHeight;
   const ov = document.createElement('div');
   ov.className = 'fx-pour';
-  ov.innerHTML = `<div class="fx-veil"></div><div class="fx-bottle">${bottleHtml}</div><div class="fx-stream"></div><div class="fx-tk">${TOKKURI}</div><div class="fx-ayumin"><img src="assets/characters/ayumin/ayumin.webp" alt=""></div>`;
+  ov.innerHTML = `<div class="fx-veil"></div><div class="fx-bottle">${bottleHtml}</div><div class="fx-stream"></div><div class="fx-tk">${TOKKURI}</div><div class="fx-ayumin"><img src="assets/characters/ayumin/ayumin.svg" alt=""></div>`;
   document.body.appendChild(ov);
   const veil = ov.querySelector('.fx-veil');
   const bottle = ov.querySelector('.fx-bottle');

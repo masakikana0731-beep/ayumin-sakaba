@@ -1,15 +1,13 @@
 // アプリ本体をキャッシュしてオフラインでも起動できるようにする
-const CACHE = 'sake-label-book-v18';
+const CACHE = 'sake-label-book-v19';
 const FONT_CACHE = 'sake-fonts-v1';
 const ASSETS = [
   './', './index.html', './styles.css', './manifest.webmanifest',
   './js/app.js', './js/db.js', './js/camera.js', './js/correct.js', './js/data.js', './js/lookup.js', './js/profile.js', './js/profiles/sake.js', './js/profiles/sake-brands.js',
   './js/model.js', './js/detect.js', './js/card.js', './js/icons.js', './js/mascot.js', './js/character.js', './js/demo.js', './js/views.js', './js/filters.js',
-  './js/labelart.js', './js/pairing.js', './js/season.js', './js/amakara.js', './js/poster.js', './js/fx.js', './js/gestures.js', './js/themes.js', './js/voice.js',
-  './assets/characters/ayumin/ayumin.webp',
-  './assets/voice/std-pour.mp3', './assets/voice/std-greet.mp3', './assets/voice/std-recommend.mp3', './assets/voice/std-record.mp3', './assets/voice/std-otsukare.mp3',
-  './icons/icon.svg', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png',
-  './icons/apple-touch-icon.png', './icons/favicon-64.png',
+  './js/labelart.js', './js/pairing.js', './js/season.js', './js/amakara.js', './js/poster.js', './js/fx.js', './js/gestures.js', './js/themes.js', './js/voice.js', './js/voice-data.js',
+  './assets/characters/ayumin/ayumin.svg',
+  './icons/icon.svg',
 ];
 
 self.addEventListener('install', (e) => {
