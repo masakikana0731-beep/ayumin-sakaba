@@ -6,11 +6,11 @@
 export default {
   name: 'あゆみん',
   images: {
-    normal: 'ayumin/ayumin.png',
-    happy: 'ayumin/ayumin.png',
-    wink: 'ayumin/ayumin.png',
-    surprised: 'ayumin/ayumin.png',
-    sleepy: 'ayumin/ayumin.png',
-    cheers: 'ayumin/ayumin.png',
+    normal: 'ayumin/ayumin.webp',
+    happy: 'ayumin/ayumin.webp',
+    wink: 'ayumin/ayumin.webp',
+    surprised: 'ayumin/ayumin.webp',
+    sleepy: 'ayumin/ayumin.webp',
+    cheers: 'ayumin/ayumin.webp',
   },
 };
